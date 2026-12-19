@@ -12,7 +12,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BarcodeMRZRFIDStage",
-            url: "https://pods.regulaforensics.com/Stage/BarcodeMRZRFIDStage/9.12.22242/DocumentReaderCoreStage_barcodemrzrfid_9.12.22242.zip",
-            checksum: "fcca84b0747c5de2f388e95b10e8aa1449ec028d286c77dda9f637a829be5676"),
+            url: "https://pods.regulaforensics.com/Stage/BarcodeMRZRFIDStage/9.12.22265/DocumentReaderCoreStage_barcodemrzrfid_9.12.22265.zip",
+            checksum: "d00dc6a532e9e60e4c8949471469d9764ca8f0a8c0b276f9ab3705562813fed8"),
     ]
 )
